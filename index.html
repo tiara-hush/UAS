@@ -6,7 +6,172 @@
     <title>Document</title>
     <link href="./src/output.css" rel="stylesheet">
 </head>
-<body>
-    
+<body class="bg-white text-gray-800">
+    <!-- tiara header -->
+     <header class="min-h-100px bg-white">
+    <nav class="flex items-center justify-between px-8 py-4 text-black">
+
+        <!-- Logo -->
+        <h2 class="text-2xl font-bold">TIARA</h2>
+
+        <!-- Tombol RTL -->
+        <button>RTL</button>
+
+        <!-- Dark Mode -->
+        <button id="dark-toggle"
+            type="button"
+            class="shrink-0 ml-3 px-3 py-2 rounded-full bg-blue-100 text-blue-700 hover:bg-blue-200 transition duration-300 dark:bg-blue-900 dark:text-blue-100">
+            ☀️
+        </button>
+
+        <!-- Menu Mobile -->
+        <button id="menuBtn" class="md:hidden text-2xl text-blue-700">
+            ☰
+        </button>
+
+        <!-- Menu Navigasi -->
+        <div id="navMenu"
+            class="hidden absolute top-full left-0 w-full bg-[#fffaf5] p-5
+            flex-col gap-4 shadow-md md:static md:flex md:flex-row
+            md:w-auto md:p-0 md:shadow-none">
+
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+    </nav>
+</header>
+<!-- tiara hero section -->
+        <div id="home" class="px-5">
+            <h1 class="text-5xl font-bold">TIARA</h1>
+            <p>Production-ready theme specially designed for Businnes, Marketing, SaaS dan Startup websites.</p>
+        </div>
+        <div>
+            <img src="images/foto1.png"
+            class="h-400px w-700 object-cover rounded-xl">
+        </div>
+     </header>
+<!-- tiara service -->
+<section id="services" class="py-20 px-8 bg-white">
+  <div class="mb-12">
+    <h2 class="text-4xl font-bold mt-3">
+      TIARA Services
+    </h2>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl">
+    <div class="bg-blue-300 p-8 rounded-xl">
+      <div class=" mb-4">01</div>
+      <h3 class="text-xl font-bold mb-3">Design</h3>
+      <p class="text-gray-600">
+       lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dicta vitae culpa excepturi. Asperiores quaerat, aliquam id nihil numquam, dicta, reiciendis mollitia itaque voluptatibus esse alias corrupti saepe animi magni?
+      </p>
+    </div>
+
+    <div class="bg-blue-300 p-8 rounded-xl">
+      <div class=" mb-4">02</div>
+      <h3 class="text-xl font-bold mb-3">Development</h3>
+      <p class="text-gray-600">
+        lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dicta vitae culpa excepturi. Asperiores quaerat, aliquam id nihil numquam, dicta, reiciendis mollitia itaque voluptatibus esse alias corrupti saepe animi magni?
+      </p>
+    </div>
+
+    <div class="bg-blue-300 p-8 rounded-xl">
+      <div class=" mb-4">03</div>
+      <h3 class="text-xl font-bold mb-3">Maintence</h3>
+      <p class="text-gray-600">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dicta vitae culpa excepturi. Asperiores quaerat, aliquam id nihil numquam, dicta, reiciendis mollitia itaque voluptatibus esse alias corrupti saepe animi magni?
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- about tiara -->
+<section id="about" class="py-20 px-8 bg-white">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-4xl font-bold">About TIARA</h2>
+    </div>
+    <!-- Teks -->
+    <div>
+      <p class="text-gray-600 leading-7 mb-5">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia facilis, reiciendis quisquam, voluptatibus perspiciatis iste nemo eius, quaerat consequuntur ex dignissimos impedit deleniti in. Voluptas, deserunt! Sunt at atque consectetur praesentium repellendus iure alias voluptate aliquid facere eos iste, in, placeat ducimus? Accusantium, consequatur id, modi aliquid blanditiis obcaecati, itaque molestias maiores laborum non iure minus voluptates commodi voluptatem ex rem possimus sunt officiis consectetur quia! Obcaecati commodi iste totam impedit eligendi saepe facere fugiat dignissimos delectus deserunt laboriosam vitae ratione ipsum blanditiis quaerat ad asperiores fuga, atque recusandae! Expedita architecto molestias, ipsum porro minima voluptatem eos asperiores sunt ab.
+      </p>
+
+      <a href="#menu"
+        class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-full">
+        Learn more about us
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- footer tiara -->
+<footer id="contact" class="bg-sky-100 px-8 py-12">
+
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+
+        <!-- Kolom 1: Brand -->
+        <div class="md:col-span-2">
+
+            <h2 class="text-xl font-bold text-gray-900 mb-5">
+                Blast
+            </h2>
+
+            <p class="text-sm text-gray-600 leading-relaxed max-w-sm">
+                Production-ready theme specially designed for
+                Business, Marketing, SaaS and Startup websites.
+            </p>
+
+            <p class="text-xs text-gray-500 mt-6">
+                © 2026 Present - Blast. All rights reserved.
+                <br>
+                Distributed by
+            </p>
+
+        </div>
+
+        <!-- Kolom 2: Follow Us -->
+        <div>
+            <h3 class="font-semibold text-sm text-gray-800 mb-4">
+                Follow us
+            </h3>
+
+            <ul class="space-y-3 text-sm text-gray-600">
+                <li>
+                    <a href="#" class="hover:text-cyan-600">
+                        LinkedIn ↗
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-cyan-600">
+                        GitHub ↗
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- Kolom 3: Company -->
+        <div>
+            <h3 class="font-semibold text-sm text-gray-800 mb-4">
+                Company
+            </h3>
+
+            <ul class="space-y-3 text-sm text-gray-600">
+                <li><a href="#home" class="hover:text-cyan-600">Home</a></li>
+                <li><a href="#about" class="hover:text-cyan-600">About</a></li>
+                <li><a href="#pricing" class="hover:text-cyan-600">Pricing</a></li>
+                <li><a href="#contact" class="hover:text-cyan-600">Contact</a></li>
+            </ul>
+        </div>
+
+        
+
+    </div>
+
+</footer>
 </body>
 </html>
